@@ -4,4 +4,4 @@ dnspython
 # hindrar en sårbar version. Golvet här stänger PYSEC-2026-215 /
 # GHSA-65pc-fj4g-8rjx (CVSS 6.9). Kan tas bort när requests själv kräver
 # minst 3.15.
-idna>=3.20
+idna>=3.22
