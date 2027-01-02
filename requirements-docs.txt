@@ -12,4 +12,4 @@ pymdown-extensions==14.1
 pyyaml==6.0.5
 tomli==2.5.0
 zensical==0.1.8
-zensical-ui==0.0.47
+zensical-ui==0.0.48
